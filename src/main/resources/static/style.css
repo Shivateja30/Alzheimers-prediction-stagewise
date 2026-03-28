@@ -1,0 +1,63 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #dbeafe, #f0f9ff);
+    margin: 0;
+    padding: 0;
+}
+
+/* Container */
+.container {
+    width: 400px;
+    margin: 60px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+/* Heading */
+h2 {
+    color: #1e3a8a;
+}
+
+/* Inputs */
+input, select {
+    width: 90%;
+    padding: 10px;
+    margin: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* Button */
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 95%;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1e40af;
+}
+
+/* Result Styling */
+.result-box {
+    margin-top: 15px;
+    text-align: left;
+}
+
+ul {
+    text-align: left;
+}
+
+/* Stage Colors */
+.normal { color: green; }
+.mild { color: orange; }
+.moderate { color: darkorange; }
+.severe { color: red; }

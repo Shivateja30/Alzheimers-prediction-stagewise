@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Result</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+<div class="container">
+    <h2>📊 Prediction Result</h2>
+
+    <h3>
+        Stage:
+        <span th:text="${stage}"
+              th:classappend="
+${stage == 'Normal'} ? 'normal' :
+(${stage == 'Mild Cognitive Impairment'} ? 'mild' :
+(${stage == 'Moderate Alzheimer’s'} ? 'moderate' : 'severe'))">
+</span>
+    </h3>
+
+    <p><b>Probability:</b> <span th:text="${probability}"></span></p>
+
+    <div class="result-box">
+        <h4>🔍 Reasons:</h4>
+        <ul>
+            <li th:each="r : ${reasons}" th:text="${r}"></li>
+        </ul>
+    </div>
+
+    <a th:href="@{'/precautions?stage=' + ${stage}}">
+        <button>🩺 View Precautions</button>
+    </a>
+
+</div>
+
+</body>
+</html>

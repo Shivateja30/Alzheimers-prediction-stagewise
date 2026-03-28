@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Precautions</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+<div class="container">
+    <h2>🩺 Precautions & Remedies</h2>
+
+    <h3 th:text="${stage}"></h3>
+
+    <div th:if="${stage == 'Normal'}">
+        <p>✔ Maintain healthy lifestyle</p>
+        <p>✔ Regular exercise</p>
+        <p>✔ Balanced diet</p>
+    </div>
+
+    <div th:if="${stage == 'Mild Cognitive Impairment'}">
+        <p>✔ Brain exercises (puzzles)</p>
+        <p>✔ Reduce stress</p>
+        <p>✔ Regular monitoring</p>
+    </div>
+
+    <div th:if="${stage == 'Moderate Alzheimer’s'}">
+        <p>✔ Medication (doctor prescribed)</p>
+        <p>✔ Daily routine support</p>
+        <p>✔ Family supervision</p>
+    </div>
+
+    <div th:if="${stage == 'Severe Alzheimer’s'}">
+        <p>✔ 24/7 care required</p>
+        <p>✔ Medical supervision</p>
+        <p>✔ Safety monitoring</p>
+    </div>
+
+    <a href="/">
+        <button>🏠 Back to Home</button>
+    </a>
+
+</div>
+
+</body>
+</html>
